@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.TempleApollo_ROW9819546049",
+    "title": "Info",
+    "copyright": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)",
+    "date": "20261209"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.LaplandTree_ROW9085813836",
     "title": "Info",
     "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "Lake Braies, Fanes‑Sennes‑Braies Nature Park, Dolomites, Italy (© leonid_tit/Getty Images)",
     "date": "20261031"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.AutumnCranes_ROW2927926233",
-    "title": "Info",
-    "copyright": "Sandhill cranes, Bosque del Apache National Wildlife Refuge, New Mexico, USA (© Terry St.Louis/Getty Images)",
-    "date": "20261030"
   }
 ]
