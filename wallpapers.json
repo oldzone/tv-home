@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ROW0328950032",
+    "title": "Info",
+    "copyright": "Poinsettia plant (© egiadone/Getty Images)",
+    "date": "20261212"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.ChoptaTrek_ROW6665613614",
     "title": "Info",
     "copyright": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "Taquaras Beach, Balneário Camboriú, Brazil (© MaRabelo/Getty Images)",
     "date": "20261103"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.HudsonBear_ROW5956466149",
-    "title": "Info",
-    "copyright": "Polar bear and cubs by Hudson Bay, Manitoba, Canada (© Danita Delimont/Adobe Stock)",
-    "date": "20261102"
   }
 ]
