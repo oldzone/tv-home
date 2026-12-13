@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.FourGait_ROW7180202384",
+    "title": "Info",
+    "copyright": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
+    "date": "20261213"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ROW0328950032",
     "title": "Info",
     "copyright": "Poinsettia plant (© egiadone/Getty Images)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "People rowing among colourful bald cypress, Xuancheng, Anhui, China (© Jackal Pan/Getty Images)",
     "date": "20261104"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.Camburiu_ROW3589076688",
-    "title": "Info",
-    "copyright": "Taquaras Beach, Balneário Camboriú, Brazil (© MaRabelo/Getty Images)",
-    "date": "20261103"
   }
 ]
