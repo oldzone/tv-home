@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.CarduelisFlammea_ROW5778148476",
+    "title": "Info",
+    "copyright": "Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)",
+    "date": "20261214"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.FourGait_ROW7180202384",
     "title": "Info",
     "copyright": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "Wooden stile at a stone wall, Black Crag, Lake District, England (© Alex Treadway/Getty Images)",
     "date": "20261105"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.AutumnChina_ROW6919148725",
-    "title": "Info",
-    "copyright": "People rowing among colourful bald cypress, Xuancheng, Anhui, China (© Jackal Pan/Getty Images)",
-    "date": "20261104"
   }
 ]
