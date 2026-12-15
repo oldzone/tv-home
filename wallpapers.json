@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.BigSurWild_ROW7599844202",
+    "title": "Info",
+    "copyright": "Big Sur, California, USA (© kanonsky/Getty Images)",
+    "date": "20261215"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.CarduelisFlammea_ROW5778148476",
     "title": "Info",
     "copyright": "Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "Bamboo forest, Pīpīwai Trail, Haleakalā National Park, Maui, Hawaii, USA (© MNStudio/Getty Images)",
     "date": "20261106"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.StileCrossing_ROW6996983847",
-    "title": "Info",
-    "copyright": "Wooden stile at a stone wall, Black Crag, Lake District, England (© Alex Treadway/Getty Images)",
-    "date": "20261105"
   }
 ]
