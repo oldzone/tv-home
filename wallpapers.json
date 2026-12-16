@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.Pokljuka_ROW6861386147",
+    "title": "Info",
+    "copyright": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
+    "date": "20261216"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.BigSurWild_ROW7599844202",
     "title": "Info",
     "copyright": "Big Sur, California, USA (© kanonsky/Getty Images)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "A bison in the grasslands of Theodore Roosevelt National Park, North Dakota, USA (© Tandem Stock/Adobe Stock)",
     "date": "20261107"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.PipiwaiTrail_ROW7076353112",
-    "title": "Info",
-    "copyright": "Bamboo forest, Pīpīwai Trail, Haleakalā National Park, Maui, Hawaii, USA (© MNStudio/Getty Images)",
-    "date": "20261106"
   }
 ]
