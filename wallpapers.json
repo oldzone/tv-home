@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.Hamnoy_ROW8251071023",
+    "title": "Info",
+    "copyright": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
+    "date": "20261220"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.Ailuropoda_ROW8091279909",
     "title": "Info",
     "copyright": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "The Atlantic Forest, Brazil (© FG Trade/Getty Images)",
     "date": "20261111"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.RoseIsland_ROW8217613794",
-    "title": "Info",
-    "copyright": "Aerial view of Rose Island, The Bahamas (© Abstract Aerial Art/Getty Images)",
-    "date": "20261110"
   }
 ]
