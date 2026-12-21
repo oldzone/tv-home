@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.KunmingSolstice_ROW8439409685",
+    "title": "Info",
+    "copyright": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
+    "date": "20261221"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.Hamnoy_ROW8251071023",
     "title": "Info",
     "copyright": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "North Window, Arches National Park, Moab, Utah, USA (© lightphoto/Getty Images)",
     "date": "20261112"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.Atlantica_ROW8494593651",
-    "title": "Info",
-    "copyright": "The Atlantic Forest, Brazil (© FG Trade/Getty Images)",
-    "date": "20261111"
   }
 ]
