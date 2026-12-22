@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.Campeche_ROW8623254820",
+    "title": "Info",
+    "copyright": "Florianópolis, Campeche Beach, Brazil (© MaRabelo/Getty Images)",
+    "date": "20261222"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.KunmingSolstice_ROW8439409685",
     "title": "Info",
     "copyright": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "Abraham Lake in Alberta, Canada (© Guang Cao/Getty Images)",
     "date": "20261113"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.NorthWindow_ROW5709754561",
-    "title": "Info",
-    "copyright": "North Window, Arches National Park, Moab, Utah, USA (© lightphoto/Getty Images)",
-    "date": "20261112"
   }
 ]
