@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.LittleReindeer_ROW4983732946",
+    "title": "Info",
+    "copyright": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)",
+    "date": "20261225"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.TadamiLineTrain_ROW7513799688",
     "title": "Info",
     "copyright": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "Gila Cliff Dwellings National Monument, New Mexico, USA (© Chiara Salvadori/Getty Images)",
     "date": "20261116"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.FirstFrost_ROW5798320108",
-    "title": "Info",
-    "copyright": "Frozen azalea with red leaves (© avoferten/Shutterstock)",
-    "date": "20261115"
   }
 ]
