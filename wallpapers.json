@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ROW5087879315",
+    "title": "Info",
+    "copyright": "Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)",
+    "date": "20261226"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.LittleReindeer_ROW4983732946",
     "title": "Info",
     "copyright": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "Trail of the Cedars, Glacier National Park, Montana, USA (© DBushue Photography/Getty Images)",
     "date": "20261117"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.GilaCliff_ROW5960011422",
-    "title": "Info",
-    "copyright": "Gila Cliff Dwellings National Monument, New Mexico, USA (© Chiara Salvadori/Getty Images)",
-    "date": "20261116"
   }
 ]
