@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.GreenlandAurora_ROW5172590623",
+    "title": "Info",
+    "copyright": "Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)",
+    "date": "20261227"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ROW5087879315",
     "title": "Info",
     "copyright": "Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "Pair of barn owls (© Zahoor Salmi/Getty Images)",
     "date": "20261118"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.TrailCedars_ROW6107816047",
-    "title": "Info",
-    "copyright": "Trail of the Cedars, Glacier National Park, Montana, USA (© DBushue Photography/Getty Images)",
-    "date": "20261117"
   }
 ]
