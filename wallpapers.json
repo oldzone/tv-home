@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.Nymphaeaceae_ROW5263027403",
+    "title": "Info",
+    "copyright": "Water lily leaves in the Amazon rainforest, Belém, Brazil (© Paulo Amorim/Getty Images)",
+    "date": "20261228"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.GreenlandAurora_ROW5172590623",
     "title": "Info",
     "copyright": "Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "Coast redwoods near Melbourne, Victoria, Australia (© James Yu/Getty Images)",
     "date": "20261119"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.BarnOwlsUnite_ROW6271604820",
-    "title": "Info",
-    "copyright": "Pair of barn owls (© Zahoor Salmi/Getty Images)",
-    "date": "20261118"
   }
 ]
