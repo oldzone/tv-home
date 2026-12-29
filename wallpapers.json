@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.BoholHills_ROW5182285051",
+    "title": "Info",
+    "copyright": "Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)",
+    "date": "20261229"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.Nymphaeaceae_ROW5263027403",
     "title": "Info",
     "copyright": "Water lily leaves in the Amazon rainforest, Belém, Brazil (© Paulo Amorim/Getty Images)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)",
     "date": "20261120"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.MelbourneRedwoods_ROW6372871248",
-    "title": "Info",
-    "copyright": "Coast redwoods near Melbourne, Victoria, Australia (© James Yu/Getty Images)",
-    "date": "20261119"
   }
 ]
