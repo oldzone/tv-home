@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.LondonNYE_ROW5579559017",
+    "title": "Info",
+    "copyright": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
+    "date": "20261231"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.CastleCalascio_ROW5486259144",
     "title": "Info",
     "copyright": "Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "Icebergs, Ilulissat, Greenland (© James Yu/Getty Images)",
     "date": "20261122"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.RedNice_ROW6800043418",
-    "title": "Info",
-    "copyright": "Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)",
-    "date": "20261121"
   }
 ]
