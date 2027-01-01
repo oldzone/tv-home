@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.TreeLions_ROW5332410957",
+    "title": "Info",
+    "copyright": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
+    "date": "20270101"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.LondonNYE_ROW5579559017",
     "title": "Info",
     "copyright": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "Fiddlehead fern (© Reza Saputra/Getty Images)",
     "date": "20261123"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.GreenIceberg_ROW6926688504",
-    "title": "Info",
-    "copyright": "Icebergs, Ilulissat, Greenland (© James Yu/Getty Images)",
-    "date": "20261122"
   }
 ]
