@@ -1,5 +1,11 @@
 [
   {
+    "base": "https://www.bing.com/th?id=OHR.BlancMassif_ROW5409096459",
+    "title": "Info",
+    "copyright": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)",
+    "date": "20270102"
+  },
+  {
     "base": "https://www.bing.com/th?id=OHR.TreeLions_ROW5332410957",
     "title": "Info",
     "copyright": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
@@ -232,11 +238,5 @@
     "title": "Info",
     "copyright": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)",
     "date": "20261124"
-  },
-  {
-    "base": "https://www.bing.com/th?id=OHR.FibonacciFern_ROW6425813382",
-    "title": "Info",
-    "copyright": "Fiddlehead fern (© Reza Saputra/Getty Images)",
-    "date": "20261123"
   }
 ]
